@@ -1,0 +1,60 @@
+{
+  "navbar": {
+    "findJobs": "寻找工作",
+    "jobs": "求职",
+    "companies": "公司",
+    "resources": "资源", 
+    "about": "关于我们",
+    "myProfile": "我的简历"
+  },
+  "footer": {
+    "description": "AI 驱动的求职匹配平台，连接优秀专业人士与理想工作机会。",
+    "services": "服务",
+    "jobSearch": "求职搜索",
+    "careerGuidance": "职业指导",
+    "skillAssessment": "技能评估",
+    "resumeBuilder": "简历构建器",
+    "navigation": "导航",
+    "aboutUs": "关于我们",
+    "careers": "招聘",
+    "press": "新闻",
+    "blog": "博客",
+    "legal": "法律",
+    "termsOfService": "服务条款",
+    "privacy": "隐私政策",
+    "cookies": "Cookie 政策",
+    "licensing": "许可证",
+    "copyright": "© {year} 上海瀊拓智能科技有限公司",
+    "homepage": "首页",
+    "social": {
+      "twitter": "推特",
+      "linkedin": "领英",
+      "instagram": "Instagram",
+      "github": "GitHub"
+    },
+    "contact": {
+      "title": "联系我们",
+      "email": "general@gohuntier.com",
+      "malaysia": {
+        "address": "马来西亚吉隆坡邦沙南区垂直商业套房A座二楼 59200",
+        "phone": "+60 3-1234 5678"
+      },
+      "china": {
+        "address": "上海市浦东新区科技园A座1001室 200120",
+        "phone": "+86 138-0000-0000"
+      }
+    }
+  },
+  "languageToggle": {
+    "english": "English",
+    "chinese": "中文"
+  },
+  "navigation": {
+    "home": "首页",
+    "jobs": "职位",
+    "resume": "简历",
+    "interviews": "面试", 
+    "points": "积分",
+    "profile": "个人资料"
+  }
+}

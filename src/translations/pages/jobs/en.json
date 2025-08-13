@@ -1,0 +1,93 @@
+{
+  "title": "Explore Job Opportunities with Huntier",
+  "subtitle": "Discover your next career opportunity with AI-powered matching",
+  
+  "salaryFrom": "From",
+  "salaryUpTo": "Up to", 
+  "salaryNotSpecified": "Salary not specified",
+  
+  "fullTime": "Full Time",
+  "partTime": "Part Time",
+  "contract": "Contract",
+  "internship": "Internship",
+  
+  "campusRecruitment": "Campus Recruitment",
+  "socialRecruitment": "Social Recruitment",
+  
+  "jobDescription": "Job Description",
+  "requirements": "Requirements",
+  
+  "backToJobs": "Back to Jobs",
+  "posted": "Posted",
+  
+  "employmentType": "Employment Type",
+  "workLocation": "Work Location", 
+  "location": "Location",
+  "recruitType": "Recruit Type",
+  "minSalary": "Minimum Salary (MYR)",
+  "categories": "Categories",
+  "filters": "Filters",
+  "clearFilters": "Clear Filters",
+  "applyFilters": "Apply Filters",
+  "anySalary": "Any salary",
+  
+  "remote": "Remote",
+  "hybrid": "Hybrid", 
+  "onsite": "On-site",
+  
+  "campus": "Campus",
+  "social": "Social",
+  
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{0}m ago",
+    "hoursAgo": "{0}h ago", 
+    "daysAgo": "{0}d ago",
+    "weeksAgo": "{0}w ago",
+    "monthsAgo": "{0}mo ago",
+    "yearsAgo": "{0}y ago"
+  },
+  
+  "buttons": {
+    "applyNow": "Apply Now",
+    "applied": "Applied",
+    "viewApplication": "View Application"
+  },
+  
+  "status": {
+    "checking": "Checking...",
+    "pending": "Application Pending",
+    "reviewing": "Under Review",
+    "accepted": "Application Accepted",
+    "rejected": "Application Rejected"
+  },
+
+  "search": {
+    "placeholder": "Search jobs...",
+    "noResults": "No jobs found matching your criteria",
+    "loading": "Loading jobs...",
+    "tryAgain": "Try Again",
+    "jobsFound": "{0} jobs found",
+    "jobFound": "{0} job found"
+  },
+
+  "sorting": {
+    "recent": "Most Recent",
+    "relevant": "Most Relevant", 
+    "salaryHigh": "Salary: High to Low",
+    "salaryLow": "Salary: Low to High",
+    "company": "Company A-Z",
+    "sortBy": "Sort by"
+  },
+
+  "filterPanel": {
+    "title": "Filter Jobs"
+  },
+
+  "application": {
+    "wechatId": "WeChat ID",
+    "currentCity": "Current City",
+    "wechatIdPlaceholder": "Enter your WeChat ID (optional)",
+    "currentCityPlaceholder": "Enter your current city (optional)"
+  }
+}

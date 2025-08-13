@@ -1,0 +1,76 @@
+{
+  "navbar": {
+    "findJobs": "Find Jobs",
+    "jobs": "Jobs",
+    "companies": "Companies", 
+    "resources": "Resources",
+    "about": "About",
+    "myProfile": "My Profile"
+  },
+  "footer": {
+    "description": "Huntier offers AI-powered cross-border HR solutions, streamlining global recruitment, connecting skilled professionals, and linking businesses with local partners for efficient market entry.",
+    "services": "Services",
+    "jobSearch": "Job Search",
+    "careerGuidance": "Career Guidance",
+    "skillAssessment": "Skill Assessment",
+    "resumeBuilder": "Resume Builder",
+    "navigation": "Navigation",
+    "aboutUs": "About Us",
+    "careers": "Careers",
+    "press": "Press",
+    "blog": "Blog",
+    "legal": "Legal",
+    "termsOfService": "Terms of Service",
+    "privacy": "Privacy",
+    "cookies": "Cookies",
+    "licensing": "Licensing",
+    "copyright": "© {year} Huntier Artificial Intelligence Technology Sdn. Bhd.",
+    "homepage": "Home",
+    "social": {
+      "twitter": "Twitter",
+      "linkedin": "LinkedIn", 
+      "instagram": "Instagram",
+      "github": "GitHub"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "email": "general@gohuntier.com",
+      "malaysia": {
+        "address": "3-2, Damai Circles, Jln Damai Raya 6, Alam Damai, 56000 Kuala Lumpur, Selangor",
+        "phone": "+60 13-277 8188"
+      },
+      "china": {
+        "address": "1008, building 7, SkyBridge SOHO, No. 968, Jinzhong Road, Changning District, 200335 Shanghai",
+        "phone": "+86 138-5786-3960"
+      }
+    }
+  },
+  "languageToggle": {
+    "english": "English",
+    "chinese": "中文 (Chinese)"
+  },
+  "navigation": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "resume": "Resume", 
+    "interviews": "Interviews",
+    "points": "Points",
+    "profile": "Profile"
+  },
+  "comingSoon": {
+    "title": "Coming Soon!",
+    "description": "The {feature} feature is currently under development and will be available soon.",
+    "benefits": "This feature will help enhance your job search experience with powerful tools and insights.",
+    "action": "Got it!"
+  },
+  "auth": {
+    "welcome": "Welcome back!",
+    "login": "Login",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "loginButton": "Login",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up"
+  }
+}

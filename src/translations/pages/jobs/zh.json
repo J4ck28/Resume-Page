@@ -1,0 +1,93 @@
+{
+  "title": "与 Huntier 一起探索职位机会",
+  "subtitle": "通过AI驱动的匹配发现您的下一个职业机会",
+  
+  "salaryFrom": "起薪",
+  "salaryUpTo": "最高", 
+  "salaryNotSpecified": "薪资面议",
+  
+  "fullTime": "全职",
+  "partTime": "兼职",
+  "contract": "合同工",
+  "internship": "实习",
+  
+  "campusRecruitment": "校园招聘",
+  "socialRecruitment": "社会招聘",
+  
+  "jobDescription": "职位描述",
+  "requirements": "岗位要求",
+  
+  "backToJobs": "返回职位列表",
+  "posted": "发布于",
+  
+  "employmentType": "职位类型",
+  "workLocation": "工作地点", 
+  "location": "地区",
+  "recruitType": "招聘类型",
+  "minSalary": "最低薪资 (MYR)",
+  "categories": "职位分类",
+  "filters": "筛选条件",
+  "clearFilters": "清除筛选",
+  "applyFilters": "应用筛选",
+  "anySalary": "任意薪资",
+  
+  "remote": "远程",
+  "hybrid": "混合", 
+  "onsite": "现场",
+  
+  "campus": "校园",
+  "social": "社会",
+  
+  "time": {
+    "justNow": "刚刚",
+    "minutesAgo": "{0}分钟前",
+    "hoursAgo": "{0}小时前", 
+    "daysAgo": "{0}天前",
+    "weeksAgo": "{0}周前",
+    "monthsAgo": "{0}个月前",
+    "yearsAgo": "{0}年前"
+  },
+  
+  "buttons": {
+    "applyNow": "立即申请",
+    "applied": "已申请",
+    "viewApplication": "查看申请"
+  },
+  
+  "status": {
+    "checking": "检查中...",
+    "pending": "申请待处理",
+    "reviewing": "审核中",
+    "accepted": "申请已通过",
+    "rejected": "申请已拒绝"
+  },
+
+  "search": {
+    "placeholder": "搜索职位...",
+    "noResults": "没有找到符合条件的职位",
+    "loading": "加载职位中...",
+    "tryAgain": "重试",
+    "jobsFound": "找到 {0} 个职位",
+    "jobFound": "找到 {0} 个职位"
+  },
+
+  "sorting": {
+    "recent": "最新发布",
+    "relevant": "最相关", 
+    "salaryHigh": "薪资：从高到低",
+    "salaryLow": "薪资：从低到高",
+    "company": "公司名称 A-Z",
+    "sortBy": "排序方式"
+  },
+
+  "filterPanel": {
+    "title": "筛选职位"
+  },
+
+  "application": {
+    "wechatId": "微信号",
+    "currentCity": "当前所在城市",
+    "wechatIdPlaceholder": "请输入您的微信号（可选）",
+    "currentCityPlaceholder": "请输入您当前所在的城市（可选）"
+  }
+}
